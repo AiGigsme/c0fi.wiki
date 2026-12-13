@@ -1,12 +1,16 @@
 # C0fi
 
-Single-file visual workflow builder where your local LLM builds, wires, and runs the flows - n8n-style canvas, 100% on your machine via Ollama.
+**Single-file visual workflow builder where your local LLM builds, wires, and runs the flows — n8n-style canvas, 100% on your machine via Ollama.**
 
-C0fi is in the spirit of n8n, rebuilt around one loop the model lives inside: decide, orchestrate, create, build, run, learn. Everything runs in one HTML file against your own Ollama. No accounts, no telemetry, no cloud.
+C0fi is in the spirit of n8n, rebuilt around one inversion — the whole canvas is a single loop the model lives inside: **decide → orchestrate → create → build → run → learn**. Via Ollama, the model decides (Decision/Critic nodes), orchestrates (a chat panel that sees the whole canvas and rewires it), creates (describe a flow in plain language and it builds the nodes and wires), and builds (edits, extends, and re-runs flows mid-conversation) — then you run the flow and learn from what comes back in the Brew Log.
+
+Everything runs in one HTML file against your own Ollama. No accounts, no telemetry, no cloud. Flows export as JSON you own; finished flows export as standalone single-file apps; and flows can run themselves on a schedule (Auto Brews).
 
 ## Start here
 
-- App: c0fi-v7.0.html in the repo root; full user guide: c0fi-user-guide-v7.0.html
-- Quickstart: start Ollama with browser origins allowed, run ./start.sh for the local engine (search + read + MCP tools on :8790), then connect in Engine settings.
-- Full details: https://github.com/AiGigsme/c0fi (README.md)
-Welcome to the c0fi wiki!
+- [[Getting-Started]] — Ollama setup, `./start.sh`, standalone mode
+- [[Nodes-and-Engine]] — the node palette and what's in the box
+
+- App: `c0fi-v7.0.html`; full user guide: `c0fi-user-guide-v7.0.html` (open in a browser)
+
+Source and canonical description: https://github.com/AiGigsme/c0fi (README.md)
