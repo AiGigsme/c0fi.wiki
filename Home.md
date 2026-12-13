@@ -10,7 +10,13 @@ Everything runs in one HTML file against your own Ollama. No accounts, no teleme
 
 - [[Getting-Started]] — Ollama setup, `./start.sh`, standalone mode
 - [[Nodes-and-Engine]] — the node palette and what's in the box
+- [[Architecture]] — the decide→orchestrate→build→run→learn loop and its pieces
+- [[Troubleshooting]] — engine offline, search, decisions, ports, knowledge base
 
 - App: `c0fi-v7.0.html`; full user guide: `c0fi-user-guide-v7.0.html` (open in a browser)
 
 Source and canonical description: https://github.com/AiGigsme/c0fi (README.md)
+
+## In the app
+
+![C0fi — the self-consistency + verify demo on the canvas, with the Orchestrator panel](https://raw.githubusercontent.com/AiGigsme/c0fi/main/docs/screenshot.png)
